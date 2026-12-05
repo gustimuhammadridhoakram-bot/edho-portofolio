@@ -141,6 +141,42 @@
     .project:hover { transform: translateY(-3px); box-shadow: 0 16px 32px rgba(24, 51, 42, .10); }
     button:focus-visible, a:focus-visible, input:focus-visible, select:focus-visible, textarea:focus-visible { outline: 3px solid var(--warm); outline-offset: 3px; }
     @media (prefers-reduced-motion: reduce) { .reveal, .reveal.is-visible { opacity: 1; transform: none; transition: none; } html { scroll-behavior: auto; } }
+    /* DESAIN SERTIFIKAT */
+.certificate-grid {
+  display: grid;
+  grid-template-columns: repeat(auto-fit, minmax(240px, 1fr));
+  gap: 16px;
+}
+
+.certificate-card {
+  overflow: hidden;
+  padding: 0;
+}
+
+.certificate-card img {
+  width: 100%;
+  height: 180px;
+  object-fit: cover;
+  display: block;
+}
+
+.certificate-content {
+  padding: 18px;
+}
+
+.certificate-content h3 {
+  margin-top: 0;
+}
+
+.certificate-content p {
+  color: var(--muted);
+  font-size: .9rem;
+}
+
+.certificate-content a {
+  color: var(--accent);
+  font-weight: 600;
+}
     @media (max-width: 700px) {
       header { flex-wrap: wrap; }
       nav { position: static; order: 3; width: 100%; min-width: 0; box-shadow: none; }
@@ -299,8 +335,26 @@
           <p>Kelas X · Program Keahlian Pengembangan Perangkat Lunak dan Gim (PPLG).</p>
         </article>
         <article class="card">
-          <h3>Sertifikat & Pelatihan</h3>
-        </article>
+  <h3>Sertifikat & Pelatihan</h3>
+  <p class="muted">Sertifikat dari proses belajar dan pelatihan.</p>
+
+  <div class="certificate-grid">
+
+    <div class="card certificate-card">
+      <img src="images/Foto-sertifikat-jpeg..jpeg"
+           alt="Sertifikat ">
+
+      <div class="certificate-content">
+        <h3>HTML Fundamentals</h3>
+        <p>Pelatihan HTML</p>
+        <a href="images/Foto-sertifikat2-jpeg..jpeg" target="_blank">
+          Lihat Sertifikat ↗
+        </a>
+      </div>
+    </div>
+
+  </div>
+</article>
       </div>
     </section>
 
